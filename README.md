@@ -2,7 +2,7 @@
 
 A small-scale replication of Caruana and Niculescu-Mizil (2006), *An Empirical Comparison of Supervised Learning Algorithms*, applied to four health and neural datasets. This was my final project for COGS 118A (Machine Learning Algorithms) at UC San Diego, Fall 2026.
 
-The full write-up is in [`report.pdf`](report.pdf).
+The full write-up is in [`cogs118A_final_report.pdf`](cogs118A_final_report.pdf).
 
 ## Summary
 
