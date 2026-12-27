@@ -72,8 +72,8 @@ Class weights or threshold tuning to raise sensitivity on CDC, more subjects for
 ```
 .
 ├── README.md
-├── report.pdf
-├── notebook.ipynb        # main analysis (rename to match your file)
+├── cogs118A_final_report.pdf
+├── notebook.ipynb        # main analysis
 ├── requirements.txt
 └── figures/              # exported plots
 ```
