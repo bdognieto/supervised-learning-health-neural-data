@@ -78,17 +78,6 @@ Class weights or threshold tuning to raise sensitivity on CDC, more subjects for
 └── figures/              # exported plots
 ```
 
-## How to run
-
-```bash
-git clone <repo-url>
-cd <repo-name>
-pip install -r requirements.txt
-jupyter notebook notebook.ipynb
-```
-
-Download the four datasets from UCI (links in the report's references) and place them where the notebook expects them. Edit this section to match your actual paths or add a download script.
-
 ## Use of AI tools
 
 I used Claude (Anthropic) throughout the project to help plan the experimental design, choose datasets, explain concepts such as data leakage and group-aware cross-validation, review and debug my code, and revise report drafts. I wrote the notebook code step by step, checked every number in the report against my notebook outputs, and edited the text to reflect my own understanding.
